@@ -1,7 +1,7 @@
 #!/bin/bash
 # ============================================================
 # Script 2: FOSS Package Inspector
-# Author: Prince Chaturevdi | Course: Open Source Software
+# Author: Prince Chaturvedi | Course: Open Source Software
 # Purpose: Check if a FOSS package is installed and print
 #          version info and a philosophy note about it.
 # Usage  : ./script2_foss_inspector.sh [package_name]
